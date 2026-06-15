@@ -1,0 +1,50 @@
+.education { background: var(--bg2); }
+
+.edu__list { margin-top: 2.5rem; }
+
+.edu__card {
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  overflow: hidden;
+  max-width: 600px;
+  transition: border-color 0.2s;
+}
+
+.edu__card:hover { border-color: var(--border2); }
+
+.edu__prompt {
+  padding: 0.55rem 1.25rem;
+  background: var(--bg3);
+  border-bottom: 1px solid var(--border);
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-family: var(--mono);
+  font-size: 0.8rem;
+}
+
+.edu__ps1 { color: var(--green); }
+.edu__cmd { color: var(--text-muted); }
+
+.edu__content {
+  padding: 1.5rem 1.75rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+}
+
+.edu__degree {
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: #fff;
+}
+
+.edu__school,
+.edu__location {
+  font-family: var(--mono);
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+
+.edu__key { color: var(--green); margin-right: 0.4rem; }

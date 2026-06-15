@@ -1,0 +1,32 @@
+.section {
+  padding: 6rem 2.5rem;
+  border-top: 1px solid var(--border);
+}
+
+.container {
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+.section-label {
+  font-family: var(--mono);
+  font-size: 0.75rem;
+  color: var(--green);
+  letter-spacing: 0.1em;
+  margin-bottom: 0.6rem;
+}
+
+.section-label::before { content: '// '; opacity: 0.5; }
+
+.section-title {
+  font-size: clamp(1.8rem, 3.5vw, 2.4rem);
+  font-weight: 800;
+  color: #fff;
+  letter-spacing: -0.5px;
+  margin-bottom: 0.25rem;
+}
+
+@media (max-width: 600px) {
+  .section { padding: 4rem 1.5rem; }
+}
